@@ -1,0 +1,9 @@
+/dist/
+/bin/
+*.exe
+*.dll
+*.zip
+*.rar
+*.log
+.DS_Store
+Thumbs.db
